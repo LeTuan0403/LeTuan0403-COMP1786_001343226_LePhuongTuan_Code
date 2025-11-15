@@ -1,0 +1,25 @@
+<resources>
+    <color name="primary">#4CAF50</color>
+    <color name="secondary">#8BC34A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="app_background">#FAFAFA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="list_item_background">#F5F5F5</color>
+    <color name="list_divider">#BDBDBD</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#616161</color>
+    <color name="text_secondary_light">#555555</color>
+    <color name="text_italic">#424242</color>
+    <color name="text_tertiary_hint">#8A8A8A</color>
+    <color name="text_title_green">#2E7D32</color>
+
+    <color name="icon_hint_tint">#808080</color>
+    <color name="icon_tint_delete_reset">#F44336</color>
+    <color name="icon_tint_edit">#2196F3</color>
+    <color name="icon_tint_add_obs">#FF9800</color>
+
+    <color name="icon_tint_details">#03A9F4</color>
+</resources>

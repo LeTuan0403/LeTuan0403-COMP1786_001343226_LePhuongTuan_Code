@@ -1,0 +1,36 @@
+<resources>
+
+    <style name="CalcButton">
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:textSize">@dimen/button_text_size</item>
+        <item name="android:textColor">@color/colorTextWhite</item>
+        <item name="android:backgroundTint">@color/colorButtonDefault</item>
+        <item name="android:layout_margin">4dp</item>
+    </style>
+
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="android:background">@color/colorBackgroundDark</item>
+    </style>
+
+    <style name="CalcButton.Number" parent="CalcButton">
+        <item name="android:backgroundTint">@color/colorButtonDefault</item>
+    </style>
+
+    <style name="CalcButton.Operator" parent="CalcButton">
+        <item name="android:backgroundTint">@color/colorButtonOperator</item>
+    </style>
+
+    <style name="CalcButton.Delete" parent="CalcButton">
+        <item name="android:backgroundTint">@color/colorButtonDelete</item>
+    </style>
+
+    <style name="CalcButton.Clear" parent="CalcButton">
+        <item name="android:backgroundTint">@color/colorButtonClear</item>
+    </style>
+
+    <style name="CalcButton.Equal" parent="CalcButton">
+        <item name="android:backgroundTint">@color/colorButtonEqual</item>
+        <item name="android:textColor">@color/colorTextBlack</item>
+    </style>
+
+</resources>

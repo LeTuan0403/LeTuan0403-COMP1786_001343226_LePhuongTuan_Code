@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="layout_padding">16dp</dimen>
+    <dimen name="image_width">307dp</dimen>
+    <dimen name="image_height">599dp</dimen>
+</resources>

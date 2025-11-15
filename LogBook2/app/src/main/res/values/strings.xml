@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Image Viewer</string>
+    <string name="previous_button">Previous</string>
+    <string name="next_button">Next</string>
+
+    <!-- Added missing strings -->
+    <string name="image_counter_default">1/10</string>
+    <string name="image_description">Displayed image</string>
+</resources>
